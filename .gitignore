@@ -12,3 +12,24 @@ build/
 .idea/
 .vscode/
 *.log
+
+# Python virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+dist/
+build/
+
+# macOS
+.DS_Store
